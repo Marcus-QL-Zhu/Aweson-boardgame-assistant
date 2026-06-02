@@ -1,0 +1,13 @@
+{
+  "name": "arkham-rules",
+  "version": "1.0.0",
+  "description": "Arkham Horror LCG Rules Reference - On-demand rule lookup",
+  "author": "Marcus Zhu",
+  "triggers": [
+    "arkham rules",
+    "rule query",
+    "glossary",
+    "how does",
+    "what is"
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "pack_code": "dre",
+    "pack_name": "Dark Revelations",
+    "type_code": "asset",
+    "type_name": "Asset",
+    "faction_code": "neutral",
+    "faction_name": "Neutral",
+    "position": 20,
+    "exceptional": false,
+    "myriad": false,
+    "code": "98020",
+    "name": "Ruth Westmacott",
+    "real_name": "Ruth Westmacott",
+    "subname": "Dark Revelations",
+    "cost": 3,
+    "text": "Gloria Goldberg deck only. Replacement.\n[reaction] When an investigator fights, attempts to evade, or initiates a skill test on an encounter card, discard an encounter card that shares a [[Trait]] with that encounter card from beneath Gloria Goldberg: Reduce the difficulty of this skill test by 2.",
+    "real_text": "Gloria Goldberg deck only. Replacement.\n[reaction] When an investigator fights, attempts to evade, or initiates a skill test on an encounter card, discard an encounter card that shares a [[Trait]] with that encounter card from beneath Gloria Goldberg: Reduce the difficulty of this skill test by 2.",
+    "quantity": 1,
+    "skill_intellect": 2,
+    "skill_wild": 1,
+    "health": 2,
+    "health_per_investigator": false,
+    "sanity": 3,
+    "deck_limit": 1,
+    "slot": "Ally",
+    "real_slot": "Ally",
+    "traits": "Ally. Artist.",
+    "real_traits": "Ally. Artist.",
+    "restrictions": {
+      "investigator": {
+        "11014": "11014",
+        "98019": "98019"
+      }
+    },
+    "illustrator": "Aleksander Karcz",
+    "is_unique": true,
+    "permanent": false,
+    "double_sided": false,
+    "url": "https://arkhamdb.com/card/98020",
+    "imagesrc": "/bundles/cards/98020.png"
+  },
+  {
+    "pack_code": "dre",
+    "pack_name": "Dark Revelations",
+    "type_code": "treachery",
+    "type_name": "Treachery",
+    "subtype_code": "weakness",
+    "subtype_name": "Weakness",
+    "faction_code": "neutral",
+    "faction_name": "Neutral",
+    "position": 21,
+    "exceptional": false,
+    "myriad": false,
+    "code": "98021",
+    "name": "Liber Omnium Finium",
+    "real_name": "Liber Omnium Finium",
+    "text": "Gloria Goldberg deck only. Replacement.\n<b>Revelation</b> - Draw a random non-weakness encounter card from beneath Gloria Goldberg. That card gains peril, its effects cannot be canceled, and you get -2 to all skills while resolving its effects. If that card is an enemy, it immediately attacks you. If no card is drawn by this effect, shuffle this card back into your deck.",
+    "real_text": "Gloria Goldberg deck only. Replacement.\n<b>Revelation</b> - Draw a random non-weakness encounter card from beneath Gloria Goldberg. That card gains peril, its effects cannot be canceled, and you get -2 to all skills while resolving its effects. If that card is an enemy, it immediately attacks you. If no card is drawn by this effect, shuffle this card back into your deck.",
+    "quantity": 1,
+    "health_per_investigator": false,
+    "deck_limit": 1,
+    "traits": "Endtimes.",
+    "real_traits": "Endtimes.",
+    "restrictions": {
+      "investigator": {
+        "11014": "11014",
+        "98019": "98019"
+      }
+    },
+    "illustrator": "Andreas Zafiratos",
+    "is_unique": false,
+    "permanent": false,
+    "double_sided": false,
+    "url": "https://arkhamdb.com/card/98021",
+    "imagesrc": "/bundles/cards/98021.png"
+  }
+]

@@ -1,0 +1,456 @@
+{
+  "timestamp": "2026-03-10 23:26:26",
+  "total_packs": 74,
+  "success": 74,
+  "skipped": 0,
+  "errors": 0,
+  "total_cards": 3109,
+  "elapsed_seconds": 545.536349773407,
+  "delay_seconds": 2,
+  "results": [
+    {
+      "code": "dwlp",
+      "status": "success",
+      "count": 112,
+      "size_kb": 124.388671875
+    },
+    {
+      "code": "dwlc",
+      "status": "success",
+      "count": 221,
+      "size_kb": 311.51953125
+    },
+    {
+      "code": "ptcp",
+      "status": "success",
+      "count": 114,
+      "size_kb": 134.0224609375
+    },
+    {
+      "code": "ptcc",
+      "status": "success",
+      "count": 241,
+      "size_kb": 407.69921875
+    },
+    {
+      "code": "tfap",
+      "status": "success",
+      "count": 107,
+      "size_kb": 128.609375
+    },
+    {
+      "code": "tfac",
+      "status": "success",
+      "count": 240,
+      "size_kb": 391.212890625
+    },
+    {
+      "code": "hote",
+      "status": "success",
+      "count": 13,
+      "size_kb": 14.4765625
+    },
+    {
+      "code": "tcoa",
+      "status": "success",
+      "count": 8,
+      "size_kb": 8.4072265625
+    },
+    {
+      "code": "tdoy",
+      "status": "success",
+      "count": 12,
+      "size_kb": 14.8193359375
+    },
+    {
+      "code": "sha",
+      "status": "success",
+      "count": 10,
+      "size_kb": 12.40234375
+    },
+    {
+      "code": "tcup",
+      "status": "success",
+      "count": 106,
+      "size_kb": 136.697265625
+    },
+    {
+      "code": "tcuc",
+      "status": "success",
+      "count": 245,
+      "size_kb": 441.03515625
+    },
+    {
+      "code": "tsn",
+      "status": "success",
+      "count": 11,
+      "size_kb": 12.8046875
+    },
+    {
+      "code": "wos",
+      "status": "success",
+      "count": 10,
+      "size_kb": 11.728515625
+    },
+    {
+      "code": "fgg",
+      "status": "success",
+      "count": 11,
+      "size_kb": 13.8798828125
+    },
+    {
+      "code": "uad",
+      "status": "success",
+      "count": 9,
+      "size_kb": 10.8369140625
+    },
+    {
+      "code": "icc",
+      "status": "success",
+      "count": 11,
+      "size_kb": 13.2744140625
+    },
+    {
+      "code": "bbt",
+      "status": "success",
+      "count": 12,
+      "size_kb": 14.4853515625
+    },
+    {
+      "code": "sfk",
+      "status": "success",
+      "count": 9,
+      "size_kb": 10.4130859375
+    },
+    {
+      "code": "tsh",
+      "status": "success",
+      "count": 13,
+      "size_kb": 15.0029296875
+    },
+    {
+      "code": "dsm",
+      "status": "success",
+      "count": 11,
+      "size_kb": 12.0224609375
+    },
+    {
+      "code": "pnr",
+      "status": "success",
+      "count": 13,
+      "size_kb": 15.400390625
+    },
+    {
+      "code": "wgd",
+      "status": "success",
+      "count": 10,
+      "size_kb": 12.8466796875
+    },
+    {
+      "code": "woc",
+      "status": "success",
+      "count": 10,
+      "size_kb": 12.39453125
+    },
+    {
+      "code": "tdep",
+      "status": "success",
+      "count": 104,
+      "size_kb": 135.4501953125
+    },
+    {
+      "code": "tdec",
+      "status": "success",
+      "count": 250,
+      "size_kb": 462.8681640625
+    },
+    {
+      "code": "itd",
+      "status": "success",
+      "count": 15,
+      "size_kb": 17.435546875
+    },
+    {
+      "code": "def",
+      "status": "success",
+      "count": 11,
+      "size_kb": 13.0205078125
+    },
+    {
+      "code": "hhg",
+      "status": "success",
+      "count": 9,
+      "size_kb": 11.3896484375
+    },
+    {
+      "code": "lif",
+      "status": "success",
+      "count": 11,
+      "size_kb": 13.6376953125
+    },
+    {
+      "code": "lod",
+      "status": "success",
+      "count": 13,
+      "size_kb": 16.03125
+    },
+    {
+      "code": "itm",
+      "status": "success",
+      "count": 10,
+      "size_kb": 12.3681640625
+    },
+    {
+      "code": "ticp",
+      "status": "success",
+      "count": 109,
+      "size_kb": 135.9775390625
+    },
+    {
+      "code": "ticc",
+      "status": "success",
+      "count": 241,
+      "size_kb": 386.0283203125
+    },
+    {
+      "code": "eoep",
+      "status": "success",
+      "count": 133,
+      "size_kb": 176.48828125
+    },
+    {
+      "code": "eoec",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "tskp",
+      "status": "success",
+      "count": 128,
+      "size_kb": 197.720703125
+    },
+    {
+      "code": "tskc",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "fhvc",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "fhvp",
+      "status": "success",
+      "count": 137,
+      "size_kb": 179.6162109375
+    },
+    {
+      "code": "tdcp",
+      "status": "success",
+      "count": 129,
+      "size_kb": 174.08203125
+    },
+    {
+      "code": "tdcc",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "rttfa",
+      "status": "success",
+      "count": 15,
+      "size_kb": 17.685546875
+    },
+    {
+      "code": "rttcu",
+      "status": "success",
+      "count": 15,
+      "size_kb": 17.5517578125
+    },
+    {
+      "code": "guardians",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "hotel",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "blob",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "wog",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "mtt",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "fof",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "blbe",
+      "status": "success",
+      "count": 5,
+      "size_kb": 13.9384765625
+    },
+    {
+      "code": "tmg",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "film_fatale",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    },
+    {
+      "code": "bob",
+      "status": "success",
+      "count": 2,
+      "size_kb": 2.5615234375
+    },
+    {
+      "code": "dre",
+      "status": "success",
+      "count": 2,
+      "size_kb": 2.7529296875
+    },
+    {
+      "code": "nat",
+      "status": "success",
+      "count": 32,
+      "size_kb": 32.951171875
+    },
+    {
+      "code": "har",
+      "status": "success",
+      "count": 33,
+      "size_kb": 36.5341796875
+    },
+    {
+      "code": "win",
+      "status": "success",
+      "count": 32,
+      "size_kb": 35.17578125
+    },
+    {
+      "code": "jac",
+      "status": "success",
+      "count": 32,
+      "size_kb": 38.4052734375
+    },
+    {
+      "code": "ste",
+      "status": "success",
+      "count": 31,
+      "size_kb": 32.5205078125
+    },
+    {
+      "code": "rod",
+      "status": "success",
+      "count": 3,
+      "size_kb": 5.658203125
+    },
+    {
+      "code": "aon",
+      "status": "success",
+      "count": 3,
+      "size_kb": 5.3876953125
+    },
+    {
+      "code": "bad",
+      "status": "success",
+      "count": 3,
+      "size_kb": 4.8798828125
+    },
+    {
+      "code": "btb",
+      "status": "success",
+      "count": 8,
+      "size_kb": 10.6962890625
+    },
+    {
+      "code": "rtr",
+      "status": "success",
+      "count": 4,
+      "size_kb": 6.9375
+    },
+    {
+      "code": "otr",
+      "status": "success",
+      "count": 3,
+      "size_kb": 5.337890625
+    },
+    {
+      "code": "ltr",
+      "status": "success",
+      "count": 5,
+      "size_kb": 11.912109375
+    },
+    {
+      "code": "ptr",
+      "status": "success",
+      "count": 3,
+      "size_kb": 5.583984375
+    },
+    {
+      "code": "rop",
+      "status": "success",
+      "count": 3,
+      "size_kb": 5.62890625
+    },
+    {
+      "code": "hfa",
+      "status": "success",
+      "count": 3,
+      "size_kb": 5.4326171875
+    },
+    {
+      "code": "pap",
+      "status": "success",
+      "count": 3,
+      "size_kb": 5.6064453125
+    },
+    {
+      "code": "aof",
+      "status": "success",
+      "count": 3,
+      "size_kb": 5.5302734375
+    },
+    {
+      "code": "enc",
+      "status": "success",
+      "count": 7,
+      "size_kb": 10.857421875
+    },
+    {
+      "code": "books",
+      "status": "success",
+      "count": 0,
+      "size_kb": 0.001953125
+    }
+  ]
+}

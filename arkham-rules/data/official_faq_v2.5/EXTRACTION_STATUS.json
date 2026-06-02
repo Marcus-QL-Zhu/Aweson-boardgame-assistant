@@ -1,0 +1,97 @@
+{
+  "extraction_date": "2026-03-12",
+  "source_file": "ahc_faq_v25_february_2026-web.pdf",
+  "pdf_pages": 31,
+  "pdf_lines": 2362,
+  "document_structure": {
+    "pages_1": "Cover and Table of Contents",
+    "pages_2-25": "Notes, Errata, and FAQ",
+    "pages_26-27": "The List of Taboos",
+    "pages_28-31": "Ultimatums and Boons, Refractions"
+  },
+  "extracted_data": {
+    "rulebook_errata": {
+      "file": "errata/rulebook_errata.json",
+      "entries": 8,
+      "status": "✅ 已提取（从飞书消息手动整理）",
+      "note": "需要从完整PDF重新提取"
+    },
+    "campaign_errata": {
+      "file": "errata/campaign_errata.json",
+      "entries": 18,
+      "status": "✅ 已从PDF提取",
+      "scenarios_covered": [
+        "Blood on the Altar",
+        "The Last King",
+        "The Unspeakable Oath",
+        "The Depths of Yoth",
+        "The Boundary Beyond",
+        "The Witching Hour",
+        "The Wages of Sin",
+        "The Blob That Ate Everything",
+        "Return to Threads of Fate",
+        "Hemlock House",
+        "And more..."
+      ]
+    },
+    "card_errata": {
+      "file": "errata/card_errata_extracted.json",
+      "entries": 65,
+      "status": "✅ 已从PDF提取",
+      "note": "包含版本号和卡牌名称，需要补充修正内容"
+    },
+    "rules_clarifications": {
+      "file": "rules_clarifications.json",
+      "entries": 6,
+      "status": "⚠️ 部分完成",
+      "note": "来源于之前web_fetch获取的FAQ，不是从本次PDF提取"
+    },
+    "faq": {
+      "file": "未创建",
+      "status": "❌ 未提取",
+      "note": "PDF中FAQ分布在29个页面，需要系统提取"
+    },
+    "taboo_list": {
+      "file": "未创建",
+      "status": "❌ 未提取",
+      "location": "PDF第1935-2123行",
+      "note": "包含三类：Chained/Unchained, Mutated, Forbidden"
+    },
+    "ultimatums_boons": {
+      "file": "未创建",
+      "status": "❌ 未提取",
+      "location": "PDF第2123行开始"
+    },
+    "refractions": {
+      "file": "未创建", 
+      "status": "❌ 未提取",
+      "location": "PDF第2204行开始"
+    }
+  },
+  "issues": [
+    {
+      "issue": "PDF是两栏排版",
+      "impact": "提取的文本左右交错，难以自动解析",
+      "solution": "使用正则表达式匹配特定模式"
+    },
+    {
+      "issue": "Rules and Clarification不是独立章节",
+      "impact": "澄清内容散布在文档各处",
+      "solution": "需要手动识别和整理关键澄清"
+    },
+    {
+      "issue": "FAQ内容量大",
+      "impact": "分布在29个页面，需要大量工作",
+      "solution": "分阶段提取或使用spawn子进程"
+    }
+  ],
+  "next_steps": [
+    "从PDF重新提取rulebook_errata的完整内容",
+    "提取card_errata的修正内容（当前只有名称和版本）",
+    "系统提取FAQ的所有问答",
+    "提取Taboo List的完整内容",
+    "提取Ultimatums and Boons",
+    "提取Refractions",
+    "整合所有数据到查询系统"
+  ]
+}

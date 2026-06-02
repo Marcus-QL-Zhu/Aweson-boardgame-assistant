@@ -1,0 +1,239 @@
+{
+  "version": "2.5",
+  "source": "FFG Official FAQ v2.5",
+  "extraction_date": "2026-03-12",
+  "total_entries": 33,
+  "entries": [
+    {
+      "version": "v1.1",
+      "scenario": "Blood on the Altar, resolutions section",
+      "section": "",
+      "line_number": 63,
+      "text": "In the “If no resolution was reached” resolution, between the third and fourth bullet points, add the following bullet point: “If Dr. Henry Armitage is not listed under ‘Sacrificed to Yog-Sothoth’ in your Campaign Log, record that Dr. Henry Armitage survived The Dunwich Legacy.”"
+    },
+    {
+      "version": "v1.2",
+      "scenario": "Echoes of the Past, resolutions section",
+      "section": "",
+      "line_number": 68,
+      "text": "The final bullet point in Resolution 2 should read: “Then, add 2  tokens to the chaos bag.”"
+    },
+    {
+      "version": "v2.0",
+      "scenario": "The Last King, Resolutions 1–3",
+      "section": "",
+      "line_number": 71,
+      "text": "The Unspeakable Oath, setup ( ) The “Lunatic” trait should read “Possessed” wherever it appears, instead."
+    },
+    {
+      "version": "v2.0",
+      "scenario": "Interlude I: Lunacy’s Reward",
+      "section": "",
+      "line_number": 74,
+      "text": "The Last King, Resolutions 1–3 ( ) The name of Interlude I should read “Skeptic’s Reward,” instead."
+    },
+    {
+      "version": "v1.2",
+      "scenario": "The Unspeakable Oath, “Interlude II: Lost Soul” section",
+      "section": "",
+      "line_number": 77,
+      "text": "The first part of this interlude should read: “If an investigator resigned with the asset version of Daniel Chesterfield under their control, proceed to Daniel Survived. If the enemy version of Daniel Chesterfield was in play when the scenario ended, proceed to Daniel Was Possessed. If neither of the above are true, proceed to Daniel Did Not Survive.”"
+    },
+    {
+      "version": "v1.41",
+      "scenario": "The Depths of Yoth, “Intro 8” section",
+      "section": "",
+      "line_number": 84,
+      "text": "After the game text in this intro, add the following text: “In your Campaign Log, cross off the investigators found the missing relic and record the relic is missing.”"
+    },
+    {
+      "version": "v1.5",
+      "scenario": "The Boundary Beyond, “Silent Journey” intro sidebar",
+      "section": "",
+      "line_number": 88,
+      "text": "The effect of this sidebar should read: “Each investigator begins this scenario with 2 fewer cards in their opening hand.”"
+    },
+    {
+      "version": "v1.5",
+      "scenario": "Interlude V: The Darkness, “Growing Concern” sidebar",
+      "section": "",
+      "line_number": 92,
+      "text": "The effect of this sidebar should read: “Depending on your difficulty mode, add the following chaos token to the chaos bag for the remainder of the campaign: Easy: –3, Standard: –4, Hard: –5, Expert: –7”"
+    },
+    {
+      "version": "v1.5",
+      "scenario": "The Witching Hour, Setup",
+      "section": "",
+      "line_number": 97,
+      "text": "The third bullet point should read: “Put 5 Witch-Haunted Woods locations into play as follows: In player order, each investigator puts 1 random Witch-Haunted Woods location into play in front of him or her, until there are exactly 5 Witch Haunted Woods locations in play (see “Lost and Separated,” below). For example: In a 1-player game, there should be 5 Witch-Haunted Woods in front of that investigator. In a 2-player game, there should be 3 Witch-Haunted Woods in front of the lead investigator and 2 Witch-Haunted Woods in front of the other investigator. In a 3-player game, there should be 2 Witch-Haunted Woods in front of the lead investigator, 2 Witch-Haunted Woods in front of the next investigator, and 1 Witch-Haunted Woods in front of the final investigator. In a 4-player game, there should be 2 Witch-Haunted Woods in front of the lead investigator, and 1 Witch-Haunted Woods in front of each other investigator.”"
+    },
+    {
+      "version": "v1.5",
+      "scenario": "The Wages of Sin, resolutions section",
+      "section": "",
+      "line_number": 111,
+      "text": "The first line should read: “If no resolution was reached and at least one investigator resigned: Proceed to Resolution 1.”"
+    },
+    {
+      "version": "v2.0",
+      "scenario": "Interlude IV: Twist of Fate",
+      "section": "",
+      "line_number": 114,
+      "text": "The effect of both the second and third bullets should read: “Depending on your difficulty mode, add the following chaos token to the chaos bag for the remainder of the campaign: Easy: –3, Standard: –4, Hard: –5, Expert: –7”"
+    },
+    {
+      "version": "v1.6",
+      "scenario": "The Blob That Ate Everything, resolutions section",
+      "section": "",
+      "line_number": 119,
+      "text": "Resolution 3 should read “Resolution 2.”"
+    },
+    {
+      "version": "v2.2",
+      "scenario": "The Blob That Ate Everything, Resolution 2",
+      "section": "",
+      "line_number": 121,
+      "text": "Add “Alien Instruments”, “Corrosive Cloud”, and “G-Men” to the list of assets in play that can be added to an investigator’s deck. (Note: These assets are found in The Blob That Ate Everything ELSE.)"
+    },
+    {
+      "version": "v1.8",
+      "scenario": "Return to Threads of Fate",
+      "section": "",
+      "line_number": 125,
+      "text": "Add the following bullet point to the resolution of this scenario: Æ If the Harbinger of Valusia entered play during this scenario: =If it is in the victory display, cross out “the Harbinger is still alive” in your Campaign Log. =If it is still in play or is set aside, next to “the Harbinger is still alive” in your Campaign Log, record in parentheses how much damage is on the Harbinger of Valusia, replacing the number that was previously in parentheses."
+    },
+    {
+      "version": "v2.0",
+      "scenario": "Return to Before the Black Throne",
+      "section": "",
+      "line_number": 134,
+      "text": "Resolution 5 should read “Resolution 6.”"
+    },
+    {
+      "version": "v2.0",
+      "scenario": "Red Tide Rising, resolutions section",
+      "section": "",
+      "line_number": 136,
+      "text": "The first sentence should read “If no resolution was reached and at least one investigator resigned…”"
+    },
+    {
+      "version": "v2.1",
+      "scenario": "Sanguine Shadows, Setup",
+      "section": "",
+      "line_number": 139,
+      "text": "Replace the seventh bullet point with the following: Æ Find the double-sided La Chica Roja card, flip her to her enemy side, and resolve her concealed keyword, distributing each of those concealed mini-cards as evenly as possible among each location with a target."
+    },
+    {
+      "version": "v2.1",
+      "scenario": "Dogs of War, Resolution 6",
+      "section": "",
+      "line_number": 144,
+      "text": "Replace the second bullet point with the following (including its sub-bullets): Æ In your Campaign Log, record the following: =You haven’t seen the last of the Claret Knight. =You haven’t seen the last of the Beast in a Cowl of Crimson."
+    },
+    {
+      "version": "v2.2",
+      "scenario": "On Thin Ice, Resolution 2",
+      "section": "",
+      "line_number": 149,
+      "text": "Add the following text to the third bullet of this resolution: Æ If no investigator controlled the Sable Glass at the end of the scenario, choose an investigator to be its bearer. Update the Campaign Log accordingly."
+    },
+    {
+      "version": "v2.2",
+      "scenario": "Shades of Suffering, Setup",
+      "section": "",
+      "line_number": 154,
+      "text": "Add the following after the fourth bullet point: Æ Gather each decoy mini-card and the Tzu San Niang mini-card and set them aside, out of play."
+    },
+    {
+      "version": "v2.1",
+      "scenario": "Congress of the Keys, Setup",
+      "section": "",
+      "line_number": 159,
+      "text": "The bullet points that instructs players to “Gather each decoy mini-card and each of the following mini-cards” should come before the bullet point that instructs you to “Find each Coterie enemy…”"
+    },
+    {
+      "version": "v2.2",
+      "scenario": "Congress of the Keys, Setup",
+      "section": "",
+      "line_number": 163,
+      "text": "Add the following sub-bullet after the fourth bullet point: =Remove all other Coterie enemies from the game."
+    },
+    {
+      "version": "v2.3",
+      "scenario": "The Feast of Hemlock Vale Campaign Setup",
+      "section": "",
+      "line_number": 166,
+      "text": "The Expert chaos bag setup should include a –7 token instead of one of the –6 tokens."
+    },
+    {
+      "version": "v2.3",
+      "scenario": "Written in Rock, “The Cave-In 4”",
+      "section": "",
+      "line_number": 169,
+      "text": "The third sub-bullet of the third bullet point should read: “Place the set aside Prismatic Shard story asset at the bottommost location in column 5.”"
+    },
+    {
+      "version": "v2.3",
+      "scenario": "Hemlock House, Setup",
+      "section": "",
+      "line_number": 172,
+      "text": ") The seventh bullet point should read “Set all five Fire! treacheries and each copy of Out of the Walls and Pulled In aside, out of play. If it is not in play, remove the Little Sylvie story asset from the game.”"
+    },
+    {
+      "version": "v2.2",
+      "scenario": "The Twisted Hollow",
+      "section": "",
+      "line_number": 177,
+      "text": "Add the following rules text before Intro 1: You cannot play this scenario unless it is Night 1."
+    },
+    {
+      "version": "v2.2",
+      "scenario": "The Longest Night",
+      "section": "",
+      "line_number": 180,
+      "text": "Add the following rules text before Intro 1: You cannot play this scenario unless it is Night 2."
+    },
+    {
+      "version": "v2.3",
+      "scenario": "Prelude: Dawn of the Final Day, Codex 7",
+      "section": "",
+      "line_number": 183,
+      "text": ") The first bullet point under Judith 2 should read: “Take control of Judith Park. When this prelude ends, set Judith Park aside, out of play.”"
+    },
+    {
+      "version": "v2.2",
+      "scenario": "Prelude: The Final Evening, Codex 6",
+      "section": "",
+      "line_number": 187,
+      "text": ") The first line of this codex should read “If Gideon told the tale of …”"
+    },
+    {
+      "version": "v2.3",
+      "scenario": "Prelude: The Final Evening, Codex 13",
+      "section": "",
+      "line_number": 190,
+      "text": "The last line of the first box in this codex should end with: “…under your control. You cannot trigger their codex during this prelude.”"
+    },
+    {
+      "version": "v2.4",
+      "scenario": "The Apiary, Scenario Setup",
+      "section": "",
+      "line_number": 193,
+      "text": "The fifth bullet point should end with “and The Inescapable encounter set.”"
+    },
+    {
+      "version": "v2.4",
+      "scenario": "The Doom of Arkham, Scenario Setup - Part I",
+      "section": "",
+      "line_number": 195,
+      "text": "Replace the fifth bullet point with: Æ Gather the Randall Tillinghast enemy, all earned artifacts, and the Horror in Clay story asset and set them aside, out of play."
+    },
+    {
+      "version": "v2.5",
+      "scenario": "Achievement List",
+      "section": "",
+      "line_number": 199,
+      "text": "The “In the Deep End” achievement should read: “...after every eligible location has been fully flooded.”"
+    }
+  ]
+}

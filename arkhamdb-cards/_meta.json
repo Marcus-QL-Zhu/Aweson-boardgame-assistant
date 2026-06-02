@@ -1,0 +1,11 @@
+{
+  "name": "arkhamdb-cards",
+  "version": "1.0.0",
+  "description": "ArkhamDB Card Data Manager - Download and manage Arkham Horror LCG card data",
+  "author": "Marcus Zhu",
+  "triggers": [
+    "download cards",
+    "update card data",
+    "arkhamdb"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "version": "2.5",
+  "updated": "2026-02-2026",
+  "source": "FFG Official FAQ v2.5 - The Legacy Edition",
+  "priority": 2,
+  "priority_label": "HIGH - Official clarifications",
+  "entries": [
+    {
+      "id": "clarification_001",
+      "topic": "Chaos Token Revelation Timing",
+      "keywords": ["chaos token", "reveal", "Rod of Carnamagos", "during", "skill test", "investigation"],
+      "question": "Do tokens revealed via Rod of Carnamagos count as 'revealed during a skill test'?",
+      "answer": "Yes; if you use Eye of Chaos to initiate an investigation, and then use the ability on Rod of Carnamagos during a player window in that skill test, those tokens are considered 'revealed during this investigation' and you can resolve the effect on Eye of Chaos.",
+      "official_source": "April 2024 FAQ",
+      "related_cards": ["10085", "10098", "07227", "07226", "07228"],
+      "related_rules": ["Skill Test Timing", "Player Windows"]
+    },
+    {
+      "id": "clarification_002",
+      "topic": "Rod of Carnamagos and Seal of the Elder Sign",
+      "keywords": ["Rod of Carnamagos", "Seal of the Elder Sign", "elder sign", "token", "reveal"],
+      "question": "If I use Rod of Carnamagos before Step 3 of a skill test (revealing 5 non-special tokens), and then commit Seal of the Elder Sign, do I get the effects of 5 elder sign tokens?",
+      "answer": "No, Seal of the Elder Sign does not treat tokens revealed via Rod of Carnamagos as elder signs. You resolve their abilities separate from one another. If you trigger Rod of Carnamagos during a skill test, you do not resolve the effects of the tokens it reveals, except for its own ability of checking for a curse token and any abilities that state 'if you reveal _ during a skill test…' (like Armageddon's ability).",
+      "official_source": "Rules Forum Answer, May 2024",
+      "related_cards": ["10085", "10098"],
+      "related_rules": ["Skill Test Timing", "Chaos Tokens"]
+    },
+    {
+      "id": "clarification_003",
+      "topic": "Eye of Chaos Curse Token Resolution",
+      "keywords": ["Eye of Chaos", "curse", "token", "for each", "separate", "cumulative"],
+      "question": "How does the Level 4 Eye of Chaos resolve multiple curse tokens? As a single cumulative effect or separate effects?",
+      "answer": "Each curse token is resolved as a separate effect (one at a time, as they're revealed from the chaos bag), because each reveal requires a specific choice to be made: add 1 charge, or deal damage/discover a clue/move.",
+      "official_source": "FAQ 2.0, section Card Ability Interpretation 2.23",
+      "related_cards": ["07227", "07226", "07228"],
+      "related_rules": ["For Each Or For Every"]
+    },
+    {
+      "id": "clarification_004",
+      "topic": "Eye of Chaos and Concealed Mini-Cards",
+      "keywords": ["Eye of Chaos", "concealed", "mini-card", "clue", "investigation"],
+      "question": "If I use Eye of Chaos to reveal Concealed Mini-Cards and reveal 3 curses during the investigation, can I get clues at connecting locations?",
+      "answer": "You can expose 1 concealed mini-card per card effect. In the case of Eye of Chaos, using it to expose a concealed card replaces all clues you would have gotten during that investigation, including any you would have received upon revealing curse tokens. If you reveal any curse tokens during the investigation, regardless of if you pass or fail, you can resolve the last sentence on Eye of Chaos. But again, if you're exposing a concealed mini-card at your location or a connecting location, you can't gain any clues from the investigation.",
+      "official_source": "Rules Forum Answer, June 2024",
+      "related_cards": ["07227"],
+      "related_rules": ["Concealed", "Investigate"]
+    },
+    {
+      "id": "clarification_005",
+      "topic": "Permanent Card Text Box",
+      "keywords": ["permanent", "blank", "text box", "treated"],
+      "question": "Can a permanent card's text box be blanked?",
+      "answer": "No. A permanent card cannot have its text box blanked or treated as if it were blank. This is a special protection for permanent cards.",
+      "official_source": "FAQ v2.5, Rules Reference p.16",
+      "related_cards": [],
+      "related_rules": ["Permanent", "Blank"]
+    },
+    {
+      "id": "clarification_006",
+      "topic": "Collection vs In-Game Areas",
+      "keywords": ["collection", "search", "deck", "set-aside", "in-game"],
+      "question": "What is the difference between the collection and in-game areas?",
+      "answer": "The collection exists outside of the game. Effects that search the collection cannot search in-game areas, such as decks or set-aside cards. If a player owns multiple copies of a single product, their collection is still only defined (for the purposes of game effects) as a single copy of each unique product they own.",
+      "official_source": "FAQ v2.5, Rules Reference p.7",
+      "related_cards": [],
+      "related_rules": ["Collection"]
+    }
+  ]
+}

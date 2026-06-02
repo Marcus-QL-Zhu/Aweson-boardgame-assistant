@@ -1,0 +1,43 @@
+{
+  "packs": [
+    {"code": "core", "name": "Core Set", "cycle": 1, "known": 184, "total": 184},
+    {"code": "rcore", "name": "Revised Core Set", "cycle": 1, "known": 116, "total": 195},
+    {"code": "core_2026", "name": "Core Set 2026", "cycle": 1, "known": 104, "total": 195},
+    {"code": "cotr", "name": "Curse of the Rougarou", "cycle": 70, "known": 36, "total": 36},
+    {"code": "coh", "name": "Carnevale of Horrors", "cycle": 70, "known": 40, "total": 40},
+    {"code": "promo", "name": "Promo", "cycle": 80, "known": 3, "total": 9},
+    {"code": "dwl", "name": "The Dunwich Legacy", "cycle": 2, "known": 104, "total": 104},
+    {"code": "tmm", "name": "The Miskatonic Museum", "cycle": 2, "known": 42, "total": 42},
+    {"code": "tece", "name": "The Essex County Express", "cycle": 2, "known": 37, "total": 37},
+    {"code": "bota", "name": "Blood on the Altar", "cycle": 2, "known": 41, "total": 41},
+    {"code": "uau", "name": "Undimensioned and Unseen", "cycle": 2, "known": 35, "total": 35},
+    {"code": "wda", "name": "Where Doom Awaits", "cycle": 2, "known": 39, "total": 39},
+    {"code": "litas", "name": "Lost in Time and Space", "cycle": 2, "known": 35, "total": 35},
+    {"code": "ptc", "name": "The Path to Carcosa", "cycle": 3, "known": 121, "total": 110},
+    {"code": "hoth", "name": "Hour of the Huntress", "cycle": 80, "known": 3, "total": 3},
+    {"code": "eotp", "name": "Echoes of the Past", "cycle": 3, "known": 41, "total": 41},
+    {"code": "tuo", "name": "The Unspeakable Oath", "cycle": 3, "known": 43, "total": 43},
+    {"code": "iotv", "name": "Ire of the Void", "cycle": 80, "known": 3, "total": 3},
+    {"code": "apot", "name": "A Phantom of Truth", "cycle": 3, "known": 40, "total": 39},
+    {"code": "tpm", "name": "The Pallid Mask", "cycle": 3, "known": 36, "total": 35},
+    {"code": "tdor", "name": "The Dirge of Reason", "cycle": 80, "known": 3, "total": 3},
+    {"code": "bsr", "name": "Black Stars Rise", "cycle": 3, "known": 43, "total": 43},
+    {"code": "tftbw", "name": "To Fight the Black Wind", "cycle": 80, "known": 3, "total": 3},
+    {"code": "dca", "name": "Dim Carcosa", "cycle": 3, "known": 59, "total": 45},
+    {"code": "tfa", "name": "The Forgotten Age", "cycle": 4, "known": 102, "total": 102},
+    {"code": "lol", "name": "The Labyrinths of Lunacy", "cycle": 70, "known": 67, "total": 70},
+    {"code": "tdg", "name": "The Deep Gate", "cycle": 80, "known": 3, "total": 3},
+    {"code": "tof", "name": "Threads of Fate", "cycle": 4, "known": 56, "total": 47},
+    {"code": "rtnotz", "name": "Return to the Night of the Zealot", "cycle": 50, "known": 48, "total": 48},
+    {"code": "tbb", "name": "The Boundary Beyond", "cycle": 4, "known": 43, "total": 43}
+  ],
+  "cycles": {
+    "1": "Core Set",
+    "2": "The Dunwich Legacy",
+    "3": "The Path to Carcosa",
+    "4": "The Forgotten Age",
+    "50": "Return to...",
+    "70": "Standalone Scenarios",
+    "80": "Promos & Special"
+  }
+}

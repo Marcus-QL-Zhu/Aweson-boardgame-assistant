@@ -1,0 +1,398 @@
+{
+  "version": "2.5",
+  "source": "FFG Official FAQ v2.5 - Card Errata",
+  "extraction_date": "2026-03-12",
+  "total_entries": 65,
+  "entries": [
+    {
+      "card_name": "Roland’s .38 Special",
+      "version": "v1.0",
+      "line_number": 160,
+      "correction_preview": "= You haven’t seen the last of the Claret Knight. Daisy’s Tote Bag ( 8) On the Lam ( 10)"
+    },
+    {
+      "card_name": "Jim Culver",
+      "version": "v1.5",
+      "line_number": 191,
+      "correction_preview": "This card’s Deckbuilding Options should read: “…up to five other level 0 Each of this card’s  symbols should be  symbols, instead. cards from any other classes (, , , and/or ).” (v2.3) Bauta ( 23), Medico Della Peste ( 24), Pantalone ( 25),"
+    },
+    {
+      "card_name": "Smite the Wicked",
+      "version": "v1.0",
+      "line_number": 197,
+      "correction_preview": "This card’s Forced ability should read: “When the game ends, if attached by 5.” enemy is in play: Zoey Samaras suffers 1 mental trauma.” (v2.0) The Last King scenario reference card ( 61)"
+    },
+    {
+      "card_name": "Searching for Izzie",
+      "version": "v1.0",
+      "line_number": 200,
+      "correction_preview": "This card’s Forced ability should read: “When the game ends, if Searching for Agenda 1b—The Patients ( 160) Izzie is in play: Jenny Barnes suffers 1 mental trauma.” Asylum Halls ( 168–170)"
+    },
+    {
+      "card_name": "Laboratory Assistant",
+      "version": "v1.6",
+      "line_number": 204,
+      "correction_preview": "The “Lunatic” trait in each of these card’s effects should read This card’s first ability should read: “Your maximum hand size is increased by 2.”"
+    },
+    {
+      "card_name": "Henry Armitage",
+      "version": "v1.3",
+      "line_number": 208,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Constance Dumaine",
+      "version": "v2.0",
+      "line_number": 209,
+      "correction_preview": "This card’s  ability should read: “After you draw a non-weakness card, Jordan Perry ( 66)"
+    },
+    {
+      "card_name": "Clover Club Pit Boss",
+      "version": "v1.2",
+      "line_number": 214,
+      "correction_preview": "This enemy’s traits should be “Humanoid. Criminal. Elite.” Ashleigh Clarke ( 69) Maniac ( 95)"
+    },
+    {
+      "card_name": "Peter Clover",
+      "version": "v1.2",
+      "line_number": 217,
+      "correction_preview": "Young Psychopath ( 96) O’Bannion’s Thug ( 97)"
+    },
+    {
+      "card_name": "Burned Ruins",
+      "version": "v1.1",
+      "line_number": 225,
+      "correction_preview": "This card’s first ability should read: “Forced – After you fail a skill test while"
+    },
+    {
+      "card_name": "Maniac",
+      "version": "v2.0",
+      "line_number": 227,
+      "correction_preview": "investigating the Burned Ruins: Flip 1 clue token on the Burned Ruins to its Young Psychopath ( 96)"
+    },
+    {
+      "card_name": "Lucky Dice",
+      "version": "v1.1",
+      "line_number": 232,
+      "correction_preview": "This card’s  ability should read: “When you reveal a non- chaos token, Hastur ( 96), and Haunted Patient ( 184) instead, respectively. spend 2 resources: Ignore that chaos token and reveal another one to resolve."
+    },
+    {
+      "card_name": "Agenda 1a—The Truth is Hidden",
+      "version": "v1.2",
+      "line_number": 240,
+      "correction_preview": "Strange Solution (Acidic Ichor) ( 263) Agenda 2a—Ransacking the Manor ( 122)"
+    },
+    {
+      "card_name": "Act 1b—A Sacrifice Made",
+      "version": "v1.6",
+      "line_number": 266,
+      "correction_preview": "The two instructions on this card should be reversed, as follows: (v1.3) Candlelit Tunnels ( 252) “Remove all clues from each location in play. The arcane presence masking the This location’s ability should read: “…If you succeed, look at the revealed"
+    },
+    {
+      "card_name": "Dr. William T. Maleson",
+      "version": "v1.2",
+      "line_number": 270,
+      "correction_preview": "This card’s  ability should read: “When you draw an encounter card from This enemy’s ability should read: “…If you succeed, look at the revealed side the encounter deck…” of any Catacombs location in play.”"
+    },
+    {
+      "card_name": "Stick to the Plan",
+      "version": "v2.0",
+      "line_number": 277,
+      "correction_preview": "This card’s  ability should read: “…attach them facedown to Stick to Occult Lexicon ( 316) the Plan.” Miss Doyle ( 30)"
+    },
+    {
+      "card_name": "Time Warp",
+      "version": "v1.4",
+      "line_number": 281,
+      "correction_preview": "out of play” instead of “remove them from the game.” The second part of this card’s ability should read: “Undo that action (return"
+    },
+    {
+      "card_name": "Madness Dies",
+      "version": "v1.3",
+      "line_number": 287,
+      "correction_preview": "into the Cosmos.” This act’s second ability should read: “Hastur cannot be defeated unless an"
+    },
+    {
+      "card_name": "Realm of Madness",
+      "version": "v1.4",
+      "line_number": 292,
+      "correction_preview": "This card’s Revelation ability should read: “Discard cards from your play (v1.7) Act 2b—Nucleus of the Universe ( 330) area and/or from your hand…” This card’s second line of game text should read: “Shuffle each empty space"
+    },
+    {
+      "card_name": "Father Mateo",
+      "version": "v1.4",
+      "line_number": 296,
+      "correction_preview": "This card’s  ability should read: “When an investigator reveals an  Old Ones into the Cosmos.” chaos token…” (v2.1) Wine Cellar ( 27a)"
+    },
+    {
+      "card_name": "Wine Cellar",
+      "version": "v2.1",
+      "line_number": 299,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Yaotl",
+      "version": "v1.4",
+      "line_number": 300,
+      "correction_preview": "This card’s  ability should read: “Discard the top card of your deck. (v2.1) Wine Cellar ( 28a)"
+    },
+    {
+      "card_name": "Wine Cellar",
+      "version": "v2.1",
+      "line_number": 302,
+      "correction_preview": "(Limit once per phase.)” This card’s ability should read: “Victorian Halls is connected to Wine Cellar,"
+    },
+    {
+      "card_name": "Act 2d—In Shadowed Talons",
+      "version": "v2.4",
+      "line_number": 305,
+      "correction_preview": "The first line of mechanical text on this card should read: “Search all in- and"
+    },
+    {
+      "card_name": "Witchweed",
+      "version": "v2.0",
+      "line_number": 307,
+      "correction_preview": "out-of-play areas for a Hunting Nightgaunt…” This card’s second bullet point should end with: “Otherwise, place it in the"
+    },
+    {
+      "card_name": "The Skeleton Key",
+      "version": "v1.41",
+      "line_number": 310,
+      "correction_preview": "This card’s  ability should read: “If The Skeleton Key is in your play area,"
+    },
+    {
+      "card_name": "Winding Gulf",
+      "version": "v2.0",
+      "line_number": 312,
+      "correction_preview": "attach it to your location…” The last sentence of this card’s Cosmos ability should instead read: “You"
+    },
+    {
+      "card_name": "Norman Withers",
+      "version": "v1.9",
+      "line_number": 315,
+      "correction_preview": "This card’s Deckbuilding Options should read: “…up to other 5 Mystic on Azathoth.” cards () level 0.”"
+    },
+    {
+      "card_name": "Unstable Energies",
+      "version": "v2.0",
+      "line_number": 318,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Carolyn Fern",
+      "version": "v1.5",
+      "line_number": 319,
+      "correction_preview": "This card’s Deckbuilding Options should read: “Guardian cards () level leave attached location” instead of “when you leave attached location.” 0-3, Neutral cards level 0-5, cards that ‘heal horror’ level 0-5, up to 15 other"
+    },
+    {
+      "card_name": "Crystallizer of Dreams",
+      "version": "v1.9",
+      "line_number": 323,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Yaztaroth",
+      "version": "v1.9",
+      "line_number": 324,
+      "correction_preview": "This card’s constant ability should read: “You cannot play assets or put to play this card…” assets into play.”"
+    },
+    {
+      "card_name": "Eldritch Inspiration",
+      "version": "v1.5",
+      "line_number": 328,
+      "correction_preview": "This card’s play requirement should read: “Play when you would resolve an Virgil Gray leaves play” instead of “if Virgil Gray is defeated.” effect on a  card that triggers “when,” “if,” or “after” a , , , , or "
+    },
+    {
+      "card_name": "Agenda 2a—Death’s Approach",
+      "version": "v1.6",
+      "line_number": 334,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Off the Galley",
+      "version": "v2.5",
+      "line_number": 335,
+      "correction_preview": "This card’s ability should read: “Locations cannot be flipped to their This card’s first effect should read: “Discard each enemy here. Move each"
+    },
+    {
+      "card_name": "Act 1a—In Pursuit of the Dead",
+      "version": "v1.6",
+      "line_number": 340,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "The Black Expanse",
+      "version": "v1.9",
+      "line_number": 341,
+      "correction_preview": "This card’s ability should read: “Locations cannot be flipped to their This card’s Forced ability should read: “After an enemy with 1 or more clues"
+    },
+    {
+      "card_name": "Otherworldly Meddler",
+      "version": "v1.7",
+      "line_number": 347,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Guiding Spirit",
+      "version": "v1.6",
+      "line_number": 360,
+      "correction_preview": "clue at your location, discover 2 total clues from among your location and This card’s Forced ability should read: “When Guiding Spirit is defeated by"
+    },
+    {
+      "card_name": "Amanda Sharpe",
+      "version": "v1.8",
+      "line_number": 365,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Guided by the Unseen",
+      "version": "v1.9",
+      "line_number": 373,
+      "correction_preview": "This card’s  ability should read “…(Limit once per test.)” The last line of this act’s first paragraph should read: “Set each concealed mini-card aside, out of play,” instead of “Remove each concealed mini-card"
+    },
+    {
+      "card_name": "Shrine of the Moirai",
+      "version": "v2.0",
+      "line_number": 376,
+      "correction_preview": "The  ability granted by this card should read: “…Any investigator at from the game.” this location may trigger this ability.” (v2.1) Court of the Outsiders ( 188)"
+    },
+    {
+      "card_name": "Act 1a—Back into the Depths",
+      "version": "v1.9",
+      "line_number": 380,
+      "correction_preview": "investigator has resigned, immediately advance to act 3b.” This card’s Objective ability should read: “…you may choose to advance”"
+    },
+    {
+      "card_name": "Geared Up",
+      "version": "v2.0",
+      "line_number": 390,
+      "correction_preview": "in this way and check your supplies. If you have chalk, you may choose This card’s effect should read: “One at a time, play…”"
+    },
+    {
+      "card_name": "Eon Chart",
+      "version": "v2.1",
+      "line_number": 394,
+      "correction_preview": "This card’s  ability should now read: “…choose and take 2 different (v2.4) Pitchfork ( 110): This card’s  ability should read: “…your location. Attached location gains…”"
+    },
+    {
+      "card_name": "Prismatic Shard",
+      "version": "v2.3",
+      "line_number": 398,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "To the Forbidden Peaks",
+      "version": "v2.1",
+      "line_number": 399,
+      "correction_preview": "This card’s  effect should read “If you fail, after this test ends…” This card’s ability should read: “When a scenario card or weakness card effect would discard…”"
+    },
+    {
+      "card_name": "To the Forbidden Peaks",
+      "version": "v2.1",
+      "line_number": 402,
+      "correction_preview": "This card’s  effect should read “After this test ends…” (v2.3) Weed-Choked Beach ( 78) This card should have the Cave trait."
+    },
+    {
+      "card_name": "Map Room",
+      "version": "v2.1",
+      "line_number": 405,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Barn",
+      "version": "v2.4",
+      "line_number": 406,
+      "correction_preview": "This card’s ability should read: “Choose 3 locations other than Hidden This card’s  ability should be a “Forced –” ability."
+    },
+    {
+      "card_name": "Ocula Obscura",
+      "version": "v2.5",
+      "line_number": 410,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Protoplasmic Mass",
+      "version": "v2.1",
+      "line_number": 411,
+      "correction_preview": "This card’s  ability should read: “ After you succeed at a skill test, if no This card’s Forced ability should read: “…activated seal: Protoplasmic Mass"
+    },
+    {
+      "card_name": "Katarina Sojka",
+      "version": "v2.5",
+      "line_number": 418,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Burden of Leadership",
+      "version": "v2.2",
+      "line_number": 419,
+      "correction_preview": "This card’s  ability should read: “ When you would reveal a chaos This card’s Revelation ability should read: “…Otherwise, for each Ally"
+    },
+    {
+      "card_name": "Predator or Prey",
+      "version": "v2.4",
+      "line_number": 426,
+      "correction_preview": "once per test.)” This card’s first bullet point should read: “Each unengaged non-Elite enemy"
+    },
+    {
+      "card_name": "Agenda 1b—The Risen Dead",
+      "version": "v2.2",
+      "line_number": 431,
+      "correction_preview": "This card’s first sentence should end with: “…for a Risen or Ghoul enemy (v2.4) Ascend the Wall ( 20) and spawn it at a random location.” This act’s Objective should read: “…you may advance.”"
+    },
+    {
+      "card_name": "Agenda 1b—Bamboozled!",
+      "version": "v2.1",
+      "line_number": 434,
+      "correction_preview": "This card’s second paragraph should read: “Find the location with a target The first sentence of this card’s unrevealed side should instead read: “Core on it nearest to La Chica Roja (or her mini-card)…” of the Vault cannot be flooded and investigators cannot move into it.”"
+    },
+    {
+      "card_name": "Special Agenda—Seeing Red",
+      "version": "v2.1",
+      "line_number": 437,
+      "correction_preview": "This card loses all story text and gains: “Forced – When this agenda would This card’s Forced ability should read: “...Slitherer in Darkness moves advance by reaching its doom threshold: Each investigator is defeated and directly to the flooded location...”"
+    },
+    {
+      "card_name": "Beneath the City",
+      "version": "v2.5",
+      "line_number": 441,
+      "correction_preview": ""
+    },
+    {
+      "card_name": "Agenda 1b—In a Shadow of Voidlight",
+      "version": "v2.1",
+      "line_number": 442,
+      "correction_preview": "This card’s first paragraph, starting on line 3, should read: “…or search the remove doom from cards in play).” encounter deck and discard pile for a Cultist enemy and draw it; it gains"
+    },
+    {
+      "card_name": "Special Agenda 2b—The Final Seal",
+      "version": "v2.4",
+      "line_number": 445,
+      "correction_preview": "concealed 1…” The first sentence on the back of this agenda should read: “If this agenda"
+    },
+    {
+      "card_name": "Act 2b—Talisman Discovered",
+      "version": "v2.1",
+      "line_number": 448,
+      "correction_preview": "The last line of this act’s third paragraph should read: “Set each concealed Otherwise…” mini-card aside, out of play,” instead of “Remove each concealed mini-card"
+    },
+    {
+      "card_name": "No Place Like Home",
+      "version": "v2.4",
+      "line_number": 451,
+      "correction_preview": "from the game.” The first Forced ability on this card should read: “When you reveal a"
+    },
+    {
+      "card_name": "Special Agenda—The Chase",
+      "version": "v2.1",
+      "line_number": 454,
+      "correction_preview": "This card’s second objective now reads: “If an enemy with The Twisted"
+    },
+    {
+      "card_name": "Samuel Blake",
+      "version": "v2.5",
+      "line_number": 456,
+      "correction_preview": "Antiprism is at Galata Docks, or if the investigator with The Twisted This card’s first line should read: “Replacement. Peril.”"
+    }
+  ]
+}

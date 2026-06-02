@@ -1,0 +1,233 @@
+{
+  "timestamp": "2026-03-10 22:25:16",
+  "total_packs": 28,
+  "successful": 28,
+  "total_cards": 417,
+  "total_time": 76.49261689186096,
+  "results": [
+    {
+      "code": "core",
+      "name": "Core Set",
+      "success": true,
+      "count": 103,
+      "time": 15.069345951080322,
+      "size": 109.11328125
+    },
+    {
+      "code": "cotr",
+      "name": "Curse of the Rougarou",
+      "success": true,
+      "count": 0,
+      "time": 0.7367160320281982,
+      "size": 0.001953125
+    },
+    {
+      "code": "coh",
+      "name": "Carnevale of Horrors",
+      "success": true,
+      "count": 0,
+      "time": 1.0636522769927979,
+      "size": 0.001953125
+    },
+    {
+      "code": "promo",
+      "name": "Promo",
+      "success": true,
+      "count": 3,
+      "time": 1.5977721214294434,
+      "size": 5.5283203125
+    },
+    {
+      "code": "dwl",
+      "name": "The Dunwich Legacy",
+      "success": true,
+      "count": 39,
+      "time": 5.747355699539185,
+      "size": 50.3271484375
+    },
+    {
+      "code": "tmm",
+      "name": "The Miskatonic Museum",
+      "success": true,
+      "count": 13,
+      "time": 1.0687768459320068,
+      "size": 13.212890625
+    },
+    {
+      "code": "tece",
+      "name": "The Essex County Express",
+      "success": true,
+      "count": 12,
+      "time": 1.9094069004058838,
+      "size": 11.6962890625
+    },
+    {
+      "code": "bota",
+      "name": "Blood on the Altar",
+      "success": true,
+      "count": 11,
+      "time": 1.3274667263031006,
+      "size": 10.24609375
+    },
+    {
+      "code": "uau",
+      "name": "Undimensioned and Unseen",
+      "success": true,
+      "count": 11,
+      "time": 4.725387811660767,
+      "size": 12.1044921875
+    },
+    {
+      "code": "wda",
+      "name": "Where Doom Awaits",
+      "success": true,
+      "count": 14,
+      "time": 0.920466423034668,
+      "size": 13.521484375
+    },
+    {
+      "code": "litas",
+      "name": "Lost in Time and Space",
+      "success": true,
+      "count": 12,
+      "time": 1.050274133682251,
+      "size": 13.2861328125
+    },
+    {
+      "code": "ptc",
+      "name": "The Path to Carcosa",
+      "success": true,
+      "count": 42,
+      "time": 2.880690097808838,
+      "size": 57.3896484375
+    },
+    {
+      "code": "hoth",
+      "name": "Hour of the Huntress",
+      "success": true,
+      "count": 2,
+      "time": 2.0223820209503174,
+      "size": 2.6611328125
+    },
+    {
+      "code": "eotp",
+      "name": "Echoes of the Past",
+      "success": true,
+      "count": 14,
+      "time": 2.9232847690582275,
+      "size": 14.5771484375
+    },
+    {
+      "code": "tuo",
+      "name": "The Unspeakable Oath",
+      "success": true,
+      "count": 12,
+      "time": 3.0012474060058594,
+      "size": 12.6318359375
+    },
+    {
+      "code": "iotv",
+      "name": "Ire of the Void",
+      "success": true,
+      "count": 2,
+      "time": 0.7929041385650635,
+      "size": 2.666015625
+    },
+    {
+      "code": "apot",
+      "name": "A Phantom of Truth",
+      "success": true,
+      "count": 11,
+      "time": 2.6754841804504395,
+      "size": 11.74609375
+    },
+    {
+      "code": "tpm",
+      "name": "The Pallid Mask",
+      "success": true,
+      "count": 12,
+      "time": 4.764678478240967,
+      "size": 12.6640625
+    },
+    {
+      "code": "tdor",
+      "name": "The Dirge of Reason",
+      "success": true,
+      "count": 2,
+      "time": 0.8508422374725342,
+      "size": 2.4306640625
+    },
+    {
+      "code": "bsr",
+      "name": "Black Stars Rise",
+      "success": true,
+      "count": 11,
+      "time": 1.8492035865783691,
+      "size": 11.7626953125
+    },
+    {
+      "code": "tftbw",
+      "name": "To Fight the Black Wind",
+      "success": true,
+      "count": 3,
+      "time": 1.3285820484161377,
+      "size": 5.939453125
+    },
+    {
+      "code": "dca",
+      "name": "Dim Carcosa",
+      "success": true,
+      "count": 12,
+      "time": 1.5596261024475098,
+      "size": 13.2568359375
+    },
+    {
+      "code": "tfa",
+      "name": "The Forgotten Age",
+      "success": true,
+      "count": 42,
+      "time": 4.614277362823486,
+      "size": 55.953125
+    },
+    {
+      "code": "lol",
+      "name": "The Labyrinths of Lunacy",
+      "success": true,
+      "count": 0,
+      "time": 1.541691541671753,
+      "size": 0.001953125
+    },
+    {
+      "code": "tdg",
+      "name": "The Deep Gate",
+      "success": true,
+      "count": 2,
+      "time": 2.16145920753479,
+      "size": 2.392578125
+    },
+    {
+      "code": "tof",
+      "name": "Threads of Fate",
+      "success": true,
+      "count": 10,
+      "time": 1.08180570602417,
+      "size": 10.822265625
+    },
+    {
+      "code": "rtnotz",
+      "name": "Return to the Night of the Zealot",
+      "success": true,
+      "count": 10,
+      "time": 3.4985506534576416,
+      "size": 10.259765625
+    },
+    {
+      "code": "tbb",
+      "name": "The Boundary Beyond",
+      "success": true,
+      "count": 12,
+      "time": 3.7292864322662354,
+      "size": 11.734375
+    }
+  ]
+}
