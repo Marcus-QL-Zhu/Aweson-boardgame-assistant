@@ -7,6 +7,8 @@ tools, and speak back with low-latency TTS.
 
 ## Architecture
 
+![Aweson architecture flow](docs/assets/architecture-flow.jpg)
+
 - Backend: Python 3.11, FastAPI, realtime WebSocket audio bridge, table-scoped
   persistence, uploaded-file tools, and SkillAgent tool execution.
 - Mobile: Flutter app for Android/HarmonyOS-style devices, live listening,
