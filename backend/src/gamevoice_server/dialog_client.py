@@ -52,6 +52,35 @@ def _clean_text(value: object) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def _ensure_heartbeat_terminal_punctuation(value: object) -> str:
+    cleaned = _clean_text(value)
+    if not cleaned:
+        return ""
+    if cleaned[-1] in "。！？!?~～…)]}\"'”’」』》":
+        return cleaned
+    return f"{cleaned}。"
+
+
+def _fallback_heartbeat_content(player_names: list[str]) -> str:
+    names = [name for name in (_clean_text(name) for name in player_names) if name]
+    if names:
+        target = names[time.monotonic_ns() % len(names)]
+        templates = (
+            "{target}，到你了，别装没听见。",
+            "{target}，牌都等凉了，快点。",
+            "{target}，别光想了，先动一下吧。",
+            "{target}，你这回合还要盘多久啊？",
+        )
+        return templates[time.monotonic_ns() % len(templates)].format(target=target)
+    templates = (
+        "宝宝们别安静了，谁来整点动静？",
+        "宝宝们，别光发呆，动起来。",
+        "来来来，谁先开个头？",
+        "都别装沉思了，该谁了？",
+    )
+    return templates[time.monotonic_ns() % len(templates)]
+
+
 def _strip_named_prefix(value: object, name: object) -> str:
     cleaned = _clean_text(value)
     assistant_name = _clean_text(name)
@@ -407,7 +436,8 @@ class MiniMaxDialogClient:
         payload = {
             "model": self.model,
             "stream": False,
-            "max_completion_tokens": 72,
+            "enable_thinking": False,
+            "max_completion_tokens": 420,
             "temperature": 0.75,
             "top_p": 0.9,
             "messages": [
@@ -440,10 +470,10 @@ class MiniMaxDialogClient:
         )
         elapsed_s = time.monotonic() - t0
         logger.info("minimax_generate_heartbeat elapsed=%.3fs players=%s", elapsed_s, player_names[:4])
-        text = self._extract_text(response)
+        text = _ensure_heartbeat_terminal_punctuation(self._extract_visible_text(response))
         if text:
             return _build_reply_contract(source="minimax", content=text)
-        return _build_reply_contract(source="minimax_fallback", content="宝宝们别安静了，谁来整点动静？")
+        return _build_reply_contract(source="minimax_fallback", content=_fallback_heartbeat_content(player_names))
 
     def stream_reply_text(
         self,
@@ -1519,11 +1549,14 @@ class MiniMaxDialogClient:
     def _build_heartbeat_system_prompt() -> str:
         return (
             "你是一个桌游陪玩语音助手，像坐在桌边的搭子。\n"
-            "当前桌面安静了一会儿，你要主动Q人，把气氛轻轻带起来。\n"
-            "只输出一句可播报的中文短句。\n"
+            "你现在只写一句马上要说出口的桌边插话。\n"
+            "只输出一句可播报的中文短句，也就是台词本身。\n"
             "不要输出 JSON、Markdown、代码块或任何结构化字段。\n"
             "不要在回复开头加助手名字或说话人前缀。\n"
             "不要提到计时器、heartbeat、系统、聆听、VAD、后台或触发规则。\n"
+            "不要分析上下文，不要总结桌况，不要复述任务，不要写“用户是”“当前”“根据上下文”“需要”。\n"
+            "不要说没听清、没收到、信号不好、识别错误或让玩家再说一遍；你是在顺嘴插话，不是在报错。\n"
+            "句尾要有自然的句号、问号或感叹号，不要输出没说完的半句话。\n"
             "语气自然、像真人顺嘴插话；可以点名一个玩家，也可以不定主语。\n"
             "没有可靠玩家名时，可以用“宝宝们”叫全桌。\n"
         )
@@ -1547,7 +1580,7 @@ class MiniMaxDialogClient:
             content = _clean_text(item.get("content"))
             if not content:
                 continue
-            if kind == "voice_transcript":
+            if kind in {"voice_transcript", "speaker_alias_evidence"}:
                 recent_lines.append(f"用户({source}): {content}")
             elif kind in {"assistant_spoken", "assistant_reply", "assistant_preview", "assistant_heartbeat"}:
                 recent_lines.append(f"助手: {_strip_named_prefix(content, assistant_name)}")
@@ -1559,18 +1592,20 @@ class MiniMaxDialogClient:
             if name and name != assistant
         ]
         if cleaned_names:
-            player_block = "可靠玩家名：" + "、".join(cleaned_names[:6])
+            player_block = "可以用的玩家称呼：" + "、".join(cleaned_names[:6])
             fallback_line = ""
         else:
             player_block = "没有可靠玩家名。"
             fallback_line = "没有可靠玩家名时，可以用“宝宝们”自然叫全桌。\n"
         return (
             f"{profile_block}\n"
-            "现在桌面安静了一会儿，主动Q人或轻轻带一下气氛。\n"
             f"{player_block}\n"
             f"{fallback_line}"
-            f"最近上下文：\n{context_block}\n"
-            "最终只输出台词本身：一句短口语，不要解释，不要查询，不要说自己为什么开口，不要复述这些要求。\n"
+            f"刚刚桌上在聊：\n{context_block}\n"
+            "如果上面有桌上内容，优先接这段内容；如果没有内容，再自然叫全桌或催一下节奏。\n"
+            "直接写一句新的台词，像坐在桌边顺嘴插话。\n"
+            "可以接桌上的话题、催一下节奏、轻轻吐槽一句，别像主持人报幕。\n"
+            "只输出这句台词，不要解释，不要查询，不要说自己为什么开口，不要复述这些要求。\n"
         )
 
     @staticmethod

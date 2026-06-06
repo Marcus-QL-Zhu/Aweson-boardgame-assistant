@@ -1249,12 +1249,90 @@ def test_minimax_dialog_client_generate_heartbeat_prompts_for_player_callout():
     system_prompt = body["messages"][0]["content"]
     user_prompt = body["messages"][1]["content"]
     assert body["stream"] is False
-    assert body["max_completion_tokens"] <= 80
+    assert body["enable_thinking"] is False
+    assert body["max_completion_tokens"] == 420
     assert "只输出一句" in system_prompt
+    assert "句尾" in system_prompt
+    assert "不要说没听清" in system_prompt
+    assert "优先接这段内容" in user_prompt
     assert "不要提到计时器" in system_prompt
-    assert "主动Q人" in user_prompt
+    assert "不要分析上下文" in system_prompt
+    assert "不要复述任务" in system_prompt
+    assert "主动Q人" not in system_prompt
+    assert "主动Q人" not in user_prompt
+    assert "当前信息" not in user_prompt
+    assert "用户要求" not in user_prompt
+    assert "直接写一句新的台词" in user_prompt
     assert "蛙爷、教主" in user_prompt
     assert "宝宝们" not in user_prompt
+
+
+def test_minimax_dialog_client_generate_heartbeat_uses_passive_listening_context():
+    captured: dict[str, object] = {}
+
+    def fake_sender(url: str, body: bytes, headers: dict[str, str], timeout: float) -> bytes:
+        captured["body"] = json.loads(body.decode("utf-8"))
+        return _text_post_response("你们这问题问得也太绕了吧。")
+
+    client = MiniMaxDialogClient(api_key="secret", request_sender=fake_sender)
+
+    client.generate_heartbeat(
+        events=[
+            {
+                "kind": "speaker_alias_evidence",
+                "source": "live_asr",
+                "content": "speaker_1：为什么要扔两个啊？",
+            }
+        ],
+        player_names=["Tango"],
+        assistant_name="宝子",
+    )
+
+    user_prompt = captured["body"]["messages"][1]["content"]
+    assert "为什么要扔两个啊" in user_prompt
+    assert "暂无" not in user_prompt
+
+
+def test_minimax_dialog_client_generate_heartbeat_ignores_reasoning_only_response():
+    calls = 0
+
+    def fake_sender(url: str, body: bytes, headers: dict[str, str], timeout: float) -> bytes:
+        nonlocal calls
+        calls += 1
+        return json.dumps(
+            {
+                "choices": [
+                    {
+                        "message": {
+                            "content": "",
+                            "reasoning_content": "用户让我扮演桌游助手，需要输出一句台词。",
+                        }
+                    }
+                ]
+            }
+        ).encode("utf-8")
+
+    client = MiniMaxDialogClient(api_key="secret", request_sender=fake_sender)
+
+    reply = client.generate_heartbeat(events=[], player_names=["Tango"], assistant_name="宝子")
+
+    assert reply["source"] == "minimax_fallback"
+    assert "用户让我" not in reply["content"]
+    assert "Tango" in reply["content"]
+    assert reply["content"] != "宝宝们别安静了，谁来整点动静？"
+    assert calls == 1
+
+
+def test_minimax_dialog_client_generate_heartbeat_adds_terminal_punctuation():
+    def fake_sender(url: str, body: bytes, headers: dict[str, str], timeout: float) -> bytes:
+        return _text_post_response("宝宝们怎么都不说话啦，手痒了没")
+
+    client = MiniMaxDialogClient(api_key="secret", request_sender=fake_sender)
+
+    reply = client.generate_heartbeat(events=[], player_names=[], assistant_name="宝子")
+
+    assert reply["source"] == "minimax"
+    assert reply["content"] == "宝宝们怎么都不说话啦，手痒了没。"
 
 
 def test_minimax_dialog_client_generate_heartbeat_allows_group_fallback_without_names():
