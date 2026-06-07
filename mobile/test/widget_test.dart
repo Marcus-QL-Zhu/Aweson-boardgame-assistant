@@ -319,7 +319,7 @@ void main() {
       ),
     );
 
-    expect(find.text('GameVoice'), findsOneWidget);
+    expect(find.text('桌游搭子'), findsOneWidget);
     expect(find.text('设定助手'), findsOneWidget);
     expect(find.text('开桌'), findsOneWidget);
     expect(find.text('加载历史'), findsOneWidget);

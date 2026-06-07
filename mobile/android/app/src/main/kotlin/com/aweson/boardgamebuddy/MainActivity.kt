@@ -1,4 +1,4 @@
-package com.example.gamevoice_mobile
+package com.aweson.boardgamebuddy
 
 import android.content.Context
 import android.media.AudioAttributes

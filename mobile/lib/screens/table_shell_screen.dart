@@ -58,6 +58,7 @@ class _TableShellScreenState extends State<TableShellScreen> {
   bool _isLiveListening = false;
   List<Map<String, dynamic>> _speakerIdentities = [];
   List<Map<String, dynamic>> _speakerIdentityReviewCandidates = [];
+  bool _speakerIdentityExpanded = false;
 
   // Live transcript display
   String _liveTranscript = '';
@@ -607,10 +608,28 @@ class _TableShellScreenState extends State<TableShellScreen> {
       return const SizedBox.shrink();
     }
     final theme = Theme.of(context);
+    final totalCount =
+        _speakerIdentities.length + _speakerIdentityReviewCandidates.length;
+    final maxCollapsedItems = totalCount > 4 ? 3 : totalCount;
+    final visibleIdentities = _speakerIdentityExpanded
+        ? _speakerIdentities
+        : _speakerIdentities.take(maxCollapsedItems).toList();
+    final remainingCollapsedSlots =
+        (maxCollapsedItems - visibleIdentities.length)
+            .clamp(0, maxCollapsedItems);
+    final visibleReviewCandidates = _speakerIdentityExpanded
+        ? _speakerIdentityReviewCandidates
+        : _speakerIdentityReviewCandidates
+            .take(remainingCollapsedSlots)
+            .toList();
+    final visibleCount =
+        visibleIdentities.length + visibleReviewCandidates.length;
+    final hiddenCount = totalCount - visibleCount;
     return Container(
+      key: const Key('speaker-identity-panel'),
       width: double.infinity,
       margin: const EdgeInsets.fromLTRB(8, 6, 8, 0),
-      padding: const EdgeInsets.all(10),
+      padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
       decoration: BoxDecoration(
         color: theme.colorScheme.surfaceContainerLow,
         borderRadius: BorderRadius.circular(12),
@@ -619,24 +638,55 @@ class _TableShellScreenState extends State<TableShellScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text('实时说话人', style: theme.textTheme.labelLarge),
-          const SizedBox(height: 8),
+          Row(
+            children: [
+              Text('实时说话人 · $totalCount', style: theme.textTheme.labelLarge),
+              const Spacer(),
+              if (totalCount > maxCollapsedItems)
+                IconButton(
+                  key: const Key('speaker-identity-toggle'),
+                  tooltip: _speakerIdentityExpanded ? '收起说话人' : '展开说话人',
+                  visualDensity: VisualDensity.compact,
+                  constraints:
+                      const BoxConstraints.tightFor(width: 36, height: 32),
+                  onPressed: () {
+                    setState(() =>
+                        _speakerIdentityExpanded = !_speakerIdentityExpanded);
+                  },
+                  icon: Icon(
+                    _speakerIdentityExpanded
+                        ? Icons.expand_less
+                        : Icons.expand_more,
+                    size: 20,
+                  ),
+                ),
+            ],
+          ),
+          const SizedBox(height: 6),
           Wrap(
             spacing: 8,
             runSpacing: 8,
             children: [
-              ..._speakerIdentities.map(
+              ...visibleIdentities.map(
                 (record) => Chip(
                   avatar: const Icon(Icons.person, size: 18),
                   label: Text(_speakerLabel(record)),
                 ),
               ),
-              ..._speakerIdentityReviewCandidates.map(
+              ...visibleReviewCandidates.map(
                 (record) => Chip(
                   avatar: const Icon(Icons.reviews, size: 18),
                   label: Text('待确认: ${_speakerLabel(record)}'),
                 ),
               ),
+              if (hiddenCount > 0)
+                ActionChip(
+                  key: const Key('speaker-identity-more-chip'),
+                  avatar: const Icon(Icons.more_horiz, size: 18),
+                  label: Text('还有 $hiddenCount 个'),
+                  onPressed: () =>
+                      setState(() => _speakerIdentityExpanded = true),
+                ),
             ],
           ),
         ],

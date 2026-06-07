@@ -999,6 +999,67 @@ void main() {
           find.byKey(const Key('context-event-live-transcript')), findsNothing);
     });
 
+    testWidgets('collapses large realtime speaker identity lists',
+        (tester) async {
+      final fakeClient = FakeLiveTranscriptionClient();
+      final fakeRecorder = FakeVoiceRecorder();
+      final fakePlayer = FakeTtsAudioPlayer();
+      final fakeDuplex = FakeDuplexAudioSession();
+      final repo = FakeGameVoiceRepository();
+
+      await tester.pumpWidget(
+        MaterialApp(
+          home: TableShellScreen(
+            table: const TableRecord(
+              id: 'table-1',
+              name: 'Speaker Table',
+              status: 'active',
+              assistantName: 'Baozi',
+            ),
+            repository: repo,
+            liveClientFactory: (_) => fakeClient,
+            voiceRecorderFactory: () => fakeRecorder,
+            ttsPlayerFactory: () => fakePlayer,
+            duplexSessionFactory: () => fakeDuplex,
+            enableRuntimePolling: false,
+            enableStatusIdleTimer: false,
+          ),
+        ),
+      );
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 50));
+
+      await tester.tap(find.byIcon(Icons.hearing_disabled));
+      await tester.pump();
+      fakeClient.emitEvent(
+        LiveTranscriptEvent(
+          event: 'transcript',
+          sliceType: 1,
+          text: 'speaker_0：测试',
+          speakerIdentities: List.generate(
+            8,
+            (index) => {
+              'display_label': '玩家$index',
+              'linked_name': '',
+            },
+          ),
+        ),
+      );
+      await tester.pump();
+
+      expect(find.byKey(const Key('speaker-identity-panel')), findsOneWidget);
+      expect(find.text('实时说话人 · 8'), findsOneWidget);
+      expect(find.text('玩家0'), findsOneWidget);
+      expect(find.text('玩家7'), findsNothing);
+      expect(
+          find.byKey(const Key('speaker-identity-more-chip')), findsOneWidget);
+
+      await tester.tap(find.byKey(const Key('speaker-identity-toggle')));
+      await tester.pump();
+
+      expect(find.text('玩家7'), findsOneWidget);
+    });
+
     testWidgets(
         'waits for live audio subscription cancellation before stopping recorder',
         (tester) async {

@@ -52,7 +52,7 @@ class _GameVoiceAppState extends State<GameVoiceApp> {
     return GameVoiceAudioSessionHost(
       policy: GameVoiceAudioSessionPolicy(),
       child: MaterialApp(
-        title: 'GameVoice',
+        title: '桌游搭子',
         theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF274C77)),
           useMaterial3: true,

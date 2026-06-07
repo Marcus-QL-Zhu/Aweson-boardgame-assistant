@@ -100,35 +100,26 @@ class _OpenTableScreenState extends State<OpenTableScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(16),
+            Expanded(
+              child: SingleChildScrollView(
                 child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Text('当前助手配置', style: Theme.of(context).textTheme.titleMedium),
-                    const SizedBox(height: 12),
-                    Text('名称: ${config?.name ?? '加载中...'}'),
-                    const SizedBox(height: 4),
-                    Text('人格: ${config?.personalityTemplate.name ?? '加载中...'}'),
-                    const SizedBox(height: 4),
-                    Text('描述: ${config?.personalityDescription ?? '加载中...'}'),
-                    const SizedBox(height: 4),
-                    Text('Voice: ${config?.voiceId.label ?? '加载中...'}'),
+                    _AssistantConfigPreview(config: config),
+                    const SizedBox(height: 16),
+                    TextField(
+                      controller: _tableNameController,
+                      decoration: const InputDecoration(
+                        labelText: '桌名',
+                        border: OutlineInputBorder(),
+                        hintText: '输入桌名或使用默认',
+                      ),
+                    ),
                   ],
                 ),
               ),
             ),
             const SizedBox(height: 16),
-            TextField(
-              controller: _tableNameController,
-              decoration: const InputDecoration(
-                labelText: '桌名',
-                border: OutlineInputBorder(),
-                hintText: '输入桌名或使用默认',
-              ),
-            ),
-            const Spacer(),
             FilledButton(
               onPressed: _isLoading ? null : _openTable,
               style: FilledButton.styleFrom(
@@ -138,6 +129,57 @@ class _OpenTableScreenState extends State<OpenTableScreen> {
                   ? const CircularProgressIndicator()
                   : const Text('确认开桌', style: TextStyle(fontSize: 18)),
             ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _AssistantConfigPreview extends StatelessWidget {
+  const _AssistantConfigPreview({required this.config});
+
+  final AssistantConfig? config;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final description = config?.personalityDescription ?? '加载中...';
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('当前助手配置', style: theme.textTheme.titleMedium),
+            const SizedBox(height: 12),
+            Text('名称: ${config?.name ?? '加载中...'}'),
+            const SizedBox(height: 4),
+            Text('人格: ${config?.personalityTemplate.name ?? '加载中...'}'),
+            const SizedBox(height: 8),
+            Text('描述', style: theme.textTheme.labelLarge),
+            const SizedBox(height: 4),
+            Container(
+              key: const Key('assistant-prompt-preview'),
+              width: double.infinity,
+              constraints: const BoxConstraints(maxHeight: 156),
+              decoration: BoxDecoration(
+                color: theme.colorScheme.surfaceContainerLow,
+                borderRadius: BorderRadius.circular(8),
+                border: Border.all(color: theme.colorScheme.outlineVariant),
+              ),
+              child: Scrollbar(
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.all(10),
+                  child: Text(
+                    description,
+                    style: theme.textTheme.bodyMedium?.copyWith(height: 1.35),
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(height: 8),
+            Text('Voice: ${config?.voiceId.label ?? '加载中...'}'),
           ],
         ),
       ),

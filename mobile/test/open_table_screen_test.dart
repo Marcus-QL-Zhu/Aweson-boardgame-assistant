@@ -1,6 +1,9 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:gamevoice_mobile/models/assistant_config.dart';
 import 'package:gamevoice_mobile/screens/open_table_screen.dart';
 import 'package:gamevoice_mobile/backend/gamevoice_repository.dart';
 
@@ -16,6 +19,37 @@ void main() {
     );
     await tester.pump();
     expect(find.text('当前助手配置'), findsOneWidget);
+    expect(find.text('确认开桌'), findsOneWidget);
+  });
+
+  testWidgets('keeps long assistant prompt preview inside a scrollable window',
+      (tester) async {
+    SharedPreferences.setMockInitialValues({
+      'assistant_config': jsonEncode(
+        AssistantConfig.defaultConfig
+            .copyWith(
+              personalityDescription: List.filled(80, '很长的人格设定').join('，'),
+            )
+            .toJson(),
+      ),
+    });
+
+    await tester.binding.setSurfaceSize(const Size(390, 640));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+
+    await tester.pumpWidget(
+      MaterialApp(
+        home: OpenTableScreen(
+          repository: _MockRepository(),
+        ),
+      ),
+    );
+    await tester.pump();
+
+    final promptWindow = find.byKey(const Key('assistant-prompt-preview'));
+    expect(promptWindow, findsOneWidget);
+    expect(find.descendant(of: promptWindow, matching: find.byType(Scrollbar)),
+        findsOneWidget);
     expect(find.text('确认开桌'), findsOneWidget);
   });
 }
@@ -101,14 +135,16 @@ class _MockRepository implements GameVoiceRepository {
       );
 
   @override
-  Future<List<ContextEventRecord>> listContext({required String tableId}) async =>
+  Future<List<ContextEventRecord>> listContext(
+          {required String tableId}) async =>
       [];
 
   @override
   Future<List<TtsJobRecord>> listTtsJobs({required String tableId}) async => [];
 
   @override
-  Future<RuntimeStateRecord> fetchRuntimeState({required String tableId}) async =>
+  Future<RuntimeStateRecord> fetchRuntimeState(
+          {required String tableId}) async =>
       const RuntimeStateRecord(
         state: 'idle',
         isUserSpeaking: false,
@@ -131,11 +167,13 @@ class _MockRepository implements GameVoiceRepository {
       );
 
   @override
-  Future<List<RuleAnalysisRecord>> listRuleAnalyses({required String tableId}) async =>
+  Future<List<RuleAnalysisRecord>> listRuleAnalyses(
+          {required String tableId}) async =>
       [];
 
   @override
-  Future<LiveDiagnosticsRecord> fetchLiveDiagnostics({required String tableId}) async =>
+  Future<LiveDiagnosticsRecord> fetchLiveDiagnostics(
+          {required String tableId}) async =>
       const LiveDiagnosticsRecord(
         websocketConnects: 0,
         websocketDisconnects: 0,
